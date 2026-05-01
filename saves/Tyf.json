@@ -1,0 +1,11 @@
+{
+  "template_id": "portrait",
+  "fields": {
+    "title": "Tyf"
+  },
+  "image_path": "/home/jaberan/repos/hub/DnD-cards/user-resources/players/Tyf/tyf.png",
+  "image_scale": 0.564453125,
+  "image_rotation": 0.0,
+  "image_offset_x": 10.0,
+  "image_offset_y": 26.0
+}

@@ -1,0 +1,11 @@
+{
+  "template_id": "portrait",
+  "fields": {
+    "title": "Garago"
+  },
+  "image_path": "/home/jaberan/repos/hub/DnD-cards/user-resources/players/Garago/Garago.jpeg",
+  "image_scale": 0.614453125,
+  "image_rotation": 0.0,
+  "image_offset_x": -26.0,
+  "image_offset_y": 40.0
+}

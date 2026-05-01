@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(identify *)",
+      "Bash(python3 -c \"import PyQt5; print\\('PyQt5', PyQt5.QtCore.PYQT_VERSION_STR\\)\")",
+      "Bash(python3 -c \"from PIL import Image; print\\('Pillow OK'\\)\")",
+      "Bash(python3 -c \"from reportlab.lib.pagesizes import A4; print\\('reportlab OK'\\)\")",
+      "Bash(pip install *)",
+      "Bash(python3 *)"
+    ]
+  }
+}
